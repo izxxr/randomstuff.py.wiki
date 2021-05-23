@@ -1,0 +1,1 @@
+Raised when the version supplied is either invalid or unsupported.
