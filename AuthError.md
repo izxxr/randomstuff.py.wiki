@@ -1,0 +1,1 @@
+Raised when the API key is invalid or you are unauthorised to access an endpoint. This is also raised when the plan selected in `get_ai_response()` method is not accessible.
