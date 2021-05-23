@@ -1,5 +1,3 @@
-# Quickstart
-
 ## Installation
 Installation can be done easily using the python package manager `pip`
 ```bash
