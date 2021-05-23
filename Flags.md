@@ -13,42 +13,42 @@ Represent the flags a joke has. It is usually returned in `get_joke()` method in
 ----
 
 ### `nsfw`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as NSFW or not. This is True if the joke is NSFW.
 
 ----
 
 ### `religious`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as religious or not. This is True if the joke is religious.
 
 ----
 
 ### `political`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as political or not. This is True if the joke is political.
 
 ----
 
 ### `racist`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as racist or not. This is True if the joke is racist.
 
 ----
 
 ### `sexist`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as sexist or not. This is True if the joke is sexist.
 
 ----
 
 ### `explicit`
-**Type:** bool
+**Type:** `bool`
 
 Determines if the joke is marked as explicit or not. This is True if the joke is explicit.
 
