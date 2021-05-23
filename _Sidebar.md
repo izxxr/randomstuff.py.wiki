@@ -1,5 +1,5 @@
 # Classes
-Client
+[Client](https://github.com/nerdguyahmad/randomstuff.py/wiki/Client)
 
 AsyncClient
 
