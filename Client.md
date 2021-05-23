@@ -29,7 +29,7 @@ The version of API to use. This is by default set to `"3"` and is recommended to
 
 ----
 
-### `get_ai_response(message: str, lang: str = 'en' type: str = 'stable', plan: str = None)`
+### `get_ai_response()`
 Gets random AI response.
 
 #### Arguments
@@ -56,7 +56,7 @@ The response as a string.
 
 ----
 
-### `get_image(type: str = 'any')`
+### `get_image()`
 Gets random image.
 
 #### Arguments
@@ -87,7 +87,7 @@ The link of image.
 
 ----
 
-### `get_joke(type: str = 'any')`
+### `get_joke()`
 Gets random joke.
 
 #### Arguments
