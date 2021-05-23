@@ -1,0 +1,1 @@
+Raised when plan provided in `plan` argument in `get_ai_response()` method is invalid.
