@@ -1,5 +1,4 @@
 # Getting Started
-[Contents](https://github.com/nerdguyahmad/randomstuff.py/wiki/Contents)
 
 [Quick Start](https://github.com/nerdguyahmad/randomstuff.py/wiki/Quickstart)
 
