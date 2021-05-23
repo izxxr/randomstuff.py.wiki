@@ -110,3 +110,6 @@ The required joke as a `Joke` object.
 **`randomstuff.AuthError`**: The API key was invalid
 
 ----
+
+### `close()`
+Closes a session
