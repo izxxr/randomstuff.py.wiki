@@ -44,6 +44,10 @@ Gets random AI response.
 
 **`(str) (optional) plan`**: Plan to use. Use this only when you have bought a paid plan otherwise it will raise `unauthorized` error. (Unsupported with version 2.)
 
+**`(str) (optional) bot_name`**: The bot's name. This is used in responses. For example if query is "What is your name?" it will return "My name is [BOT_NAME]". By default it is "RSA".
+
+**`(str) (optional) dev_name`**: The developer's name. This is used in responses. For example if query is "Who is your creator?" it will return "I was created by [DEV_NAME]". By default it is "PGamerX".
+
 #### Returns
 The response as a string.
 
