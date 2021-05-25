@@ -1,3 +1,12 @@
+
+# v1.3.1
+- Added support for `unique_key` query on `/ai/response`.
+- `get_ai_response()` take optional argument `unique_id` which is used to chat with a certain key. See [Unique Key]() page for more info.
+- New module `randomstuff.utils`
+- `utils.generate_unique_id` is a new method used to generate secure unique IDs.
+
+----
+
 # v1.3.0
 - Added support for `bot_name` and `dev_name` queries on `/ai/response`.
 - `get_ai_response()` take optional arguments `dev_name` and `bot_name` which determines developer name and bot name respectively.
