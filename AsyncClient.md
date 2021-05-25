@@ -5,6 +5,7 @@ Represent an async client. This is same as `randomstuff.Client` but this is suit
 |:--------:|
 |   `key`  |
 | `version`|
+| `suppress_warnings`|
 ----
 
 ### `key`
@@ -17,6 +18,13 @@ Your API authentication key. Get it from [here](https://api.pgamerx.com/register
 
 **Type:** `str`
 The version of API to use. This is by default set to `"3"` and is recommended to be set to `"3"` for general usage!
+
+----
+
+### `suppress_warnings`
+**Type:** `bool`
+
+If this is set to `True`, You won't get any console warnings. This does not suppress errors. It is set to `False` by default.
 
 ----
 
