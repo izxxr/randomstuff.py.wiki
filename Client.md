@@ -53,6 +53,12 @@ Gets random AI response.
 
 **`(str) (optional) dev_name`**: The developer's name. This is used in responses. For example if query is "Who is your creator?" it will return "I was created by [DEV_NAME]". By default it is "PGamerX". ***Supported in v3 only***
 
+**`(str) (optional) unique_id`**: This is used to chat with certain ID. This means if you are using a certain ID, It will save your details like if you say your name etc. If you don't pass this in it stores everything to your API key anyway. 
+
+[i] Use a secure and combination of letters and numbers. Use `randomstuff.utils.generate_unique_id()` to generate one easily.
+
+
+
 #### Returns
 The response as a string.
 
