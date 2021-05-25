@@ -1,6 +1,6 @@
 # v1.3.0
 - Added support for `bot_name` and `dev_name` queries on `/ai/response`.
-- `get_ai_response()` take optional arguments `dev_name` and `bot_name` which determines Developer name and Bot name respectively. This is used in responses.
+- `get_ai_response()` take optional arguments `dev_name` and `bot_name` which determines developer name and bot name respectively.
 - Added warnings.
 - You are now warned when initialising client with `version='2'`.
 - Add `suppress_warnings` optional argument in clients that determines whether you get console warnings or not.
