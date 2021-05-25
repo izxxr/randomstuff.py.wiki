@@ -55,7 +55,7 @@ Gets random AI response.
 
 **`(str) (optional) unique_id`**: This is used to chat with certain ID. This means if you are using a certain ID, It will save your details like if you say your name etc. If you don't pass this in it stores everything to your API key anyway. 
 
-[i] Use a secure and combination of letters and numbers. Use `randomstuff.utils.generate_unique_id()` to generate one easily.
+***Use a secure and combination of letters and numbers. Use `randomstuff.utils.generate_unique_id()` to generate one easily.***
 
 
 
