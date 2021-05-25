@@ -4,6 +4,8 @@
 
 [FAQ](https://github.com/nerdguyahmad/randomstuff.py/wiki/FAQ)
 
+[Changelogs](https://github.com/nerdguyahmad/randomstuff.py/wiki/Changelogs)
+
 # Classes
 
 [`Client`](https://github.com/nerdguyahmad/randomstuff.py/wiki/Client)
