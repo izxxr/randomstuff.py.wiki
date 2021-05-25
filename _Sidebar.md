@@ -16,6 +16,10 @@
 
 [`Flags`](https://github.com/nerdguyahmad/randomstuff.py/wiki/Flags)
 
+# Modules
+
+[`utils`](https://github.com/nerdguyahmad/randomstuff.py/wiki/utils)
+
 # Errors
 [`VersionError`](https://github.com/nerdguyahmad/randomstuff.py/wiki/VersionError)
 
