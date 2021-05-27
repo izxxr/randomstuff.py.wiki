@@ -29,4 +29,5 @@
 
 # v4 (BETA)
 [About v4](https://github.com/nerdguyahmad/randomstuff.py/wiki/v4)
+
 [`get_ai_response_beta`](https://github.com/nerdguyahmad/randomstuff.py/wiki/AuthError)
