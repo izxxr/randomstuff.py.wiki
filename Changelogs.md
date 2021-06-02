@@ -1,3 +1,9 @@
+# v1.3.2
+- Added initial support for v4 beta
+- `get_ai_response_beta()` argument added with different parameters names as default method. This is use able only with v4 beta. See [this](https://github.com/nerdguyahmad/randomstuff.py/wiki/get_ai_response_beta)
+- get_joke methods in both Client and AsyncClient classes now return correct link.
+
+----
 
 # v1.3.1
 - Added support for `unique_key` query on `/ai/response`.
