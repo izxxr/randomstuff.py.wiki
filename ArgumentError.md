@@ -1,0 +1,1 @@
+Raised upon invalid type or unsupported arguments in a method or class
