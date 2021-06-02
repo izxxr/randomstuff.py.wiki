@@ -27,6 +27,10 @@
 
 [`AuthError`](https://github.com/nerdguyahmad/randomstuff.py/wiki/AuthError)
 
+[`ServerError`](https://github.com/nerdguyahmad/randomstuff.py/wiki/ServerError)
+
+[`Argument Error`](https://github.com/nerdguyahmad/randomstuff.py/wiki/ArgumentError)
+
 # v4 (BETA)
 [About v4](https://github.com/nerdguyahmad/randomstuff.py/wiki/v4)
 
